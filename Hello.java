@@ -1,5 +1,5 @@
 class Hello {
 public static void main (String[] args ){
-System.out.println("Java application");
+System.out.println("updated Java application");
 }
 }
